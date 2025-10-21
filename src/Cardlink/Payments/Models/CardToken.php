@@ -63,7 +63,7 @@ class CardToken implements \JsonSerializable
      * 
      * @return array A standardized array format for the tokenized card.
      */
-    public function jsonSerialize()
+    public function jsonSerialize(): mixed
     {
         return [
             'token' => $this->token,

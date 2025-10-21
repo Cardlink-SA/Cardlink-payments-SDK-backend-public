@@ -21,7 +21,7 @@ class InstallmentsVariation implements \JsonSerializable
     /**
      * @param array|null $initData Initialization data array.
      */
-    public function __construct(array $initData = null)
+    public function __construct(array $initData)
     {
         if (isset($initData)) {
             $this->amount = intval($initData['amount']);
@@ -34,7 +34,7 @@ class InstallmentsVariation implements \JsonSerializable
      * 
      * @return array A standardized array format for the installments variation object.
      */
-    public function jsonSerialize()
+    public function jsonSerialize(): mixed
     {
         return [
             'amount' => $this->amount,
